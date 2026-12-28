@@ -1,0 +1,22 @@
+# LabelAnchor
+
+> LabelAnchor is a data labeling service for AI teams. It labels images, video,
+> 3D point clouds, audio and text, with two passes on every item.
+> Every engagement starts with a free trial on the client's own data (up to 50
+> samples, 1-2 day turnaround). Delivery formats: COCO, YOLO, Pascal VOC, JSON
+> or custom. Languages covered: English, Bulgarian, Arabic, Turkish, Ukrainian,
+> Russian. NDA and data processing agreement available before any data is sent.
+> Contact: contact@labelanchor.com
+
+## Pages
+
+- [Home](https://labelanchor.com/): overview of services and the free trial offer
+- [Services](https://labelanchor.com/services): bounding box, polygon, keypoint, segmentation, 3D/point cloud, video, model validation, Arabic AI training data, transcription, LLM feedback, red-teaming
+- [Solutions](https://labelanchor.com/solutions): data collection, annotation, model validation and monitoring, dedicated teams
+- [Industries](https://labelanchor.com/industries): medical imaging, automotive, industrial, retail, geospatial, language and speech
+- [How it works](https://labelanchor.com/how-it-works): five steps from intro to delivered data
+- [About](https://labelanchor.com/about): the team and quality process
+- [FAQ](https://labelanchor.com/faq): pricing, trials, formats, quality, data protection, languages
+- [Contact](https://labelanchor.com/contact): free trial form and call booking
+- [Careers](https://labelanchor.com/careers): remote annotator and reviewer roles
+- [Blog](https://labelanchor.com/blog/): practical guides on data labeling, annotation types, quality, human-in-the-loop AI and AI safety oversight

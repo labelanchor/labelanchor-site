@@ -1,0 +1,456 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Free trial: 50 items labeled in two days, free | LabelAnchor</title><link rel="canonical" href="https://labelanchor.com/free-trial">
+<meta name="description" content="Send up to 50 items of your own data. We label them, write the guideline, and return a report on what we got wrong, free, in 1 to 2 business days.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LabelAnchor">
+<meta property="og:url" content="https://labelanchor.com/free-trial">
+<meta property="og:title" content="Free trial: 50 items labeled in two days, free | LabelAnchor">
+<meta property="og:description" content="Send up to 50 items of your own data. We label them, write the guideline, and return a report on what we got wrong, free, in 1 to 2 business days.">
+<meta property="og:image" content="https://labelanchor.com/img/banner.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free trial: 50 items labeled in two days, free | LabelAnchor">
+<meta name="twitter:description" content="Send up to 50 items of your own data. We label them, write the guideline, and return a report on what we got wrong, free, in 1 to 2 business days.">
+<meta name="twitter:image" content="https://labelanchor.com/img/banner.jpg">
+<link rel="icon" type="image/svg+xml" href="img/logo-icon.svg"><link rel="apple-touch-icon" href="img/logo-icon.png">
+<meta name="theme-color" content="#0e1526">
+<style>
+
+:root{
+ --bg:#0e1526;--bg2:#0e1526;--ink:#dbe4ff;--mute:#a9b8e3;--dim:#7d8dbb;--white:#fff;
+ --cyan:#1e6bff;--teal:#7aa8ff;--violet:#ff7a1a;--lilac:#ff9a45;--pink:#ffb56b;
+ --line:rgba(120,170,230,.22);--card:linear-gradient(160deg,rgba(26,40,66,.55),rgba(15,23,41,.7));
+ --grad:linear-gradient(90deg,#ff7a1a,#ff9a45);--r:16px;--hdr:64px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--hdr) + 12px);-webkit-text-size-adjust:100%;background:var(--bg)}
+body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);overflow-x:hidden;
+ background:radial-gradient(700px 420px at 90% 0,rgba(255,122,26,.35),transparent 65%),radial-gradient(600px 400px at 0 8%,rgba(30,107,255,.14),transparent 65%),linear-gradient(180deg,var(--bg),var(--bg2) 50%,var(--bg))}
+img,svg{max-width:100%;display:block}
+a{color:var(--teal)}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:3px;border-radius:6px}
+.w{width:100%;max-width:1120px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-left))}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;color:#111;padding:8px 14px;border-radius:8px;z-index:100}
+.skip:focus{left:8px}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--grad);color:#0e1526;border:0;border-radius:10px;padding:12px 22px;font:600 16px/1.2 system-ui,sans-serif;text-decoration:none;cursor:pointer;box-shadow:0 0 24px rgba(30,107,255,.3);transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 0 32px rgba(30,107,255,.5)}
+.btn.alt{background:transparent;color:var(--cyan);border:1px solid var(--cyan);box-shadow:none}
+.btn.sm{padding:9px 16px;font-size:14px}
+
+/* header + menu */
+header{position:sticky;top:0;z-index:50;background:rgba(11,18,32,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.top{height:var(--hdr);display:flex;align-items:center;gap:20px}
+.logo{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:22px;color:#fff;text-decoration:none;letter-spacing:-.02em;margin-right:auto}.logo img{width:36px;height:36px;border-radius:9px}
+.logo b{color:#ff7a1a}
+nav ul{display:flex;gap:2px;list-style:none;margin:0;padding:0}
+nav a{display:block;color:#9fb0dd;text-decoration:none;font-size:14.5px;padding:8px 10px;border-radius:8px;transition:color .15s,background .15s}
+nav a:hover{color:#fff;background:rgba(120,170,230,.12)}
+nav a[aria-current=page]{color:var(--cyan);font-weight:600}
+.burger{display:none;width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:rgba(26,40,66,.6);cursor:pointer;padding:0;position:relative}
+.burger span,.burger::before,.burger::after{content:"";position:absolute;left:12px;right:12px;height:2px;background:#fff;border-radius:2px;transition:transform .25s,opacity .2s,top .25s}
+.burger::before{top:15px}.burger span{top:21px}.burger::after{top:27px}
+.burger[aria-expanded=true]::before{top:21px;transform:rotate(45deg)}
+.burger[aria-expanded=true] span{opacity:0}
+.burger[aria-expanded=true]::after{top:21px;transform:rotate(-45deg)}
+.mcta{display:none}
+@media(max-width:1020px){
+ .burger{display:block}
+ .top .btn.sm{display:none}
+ nav{position:absolute;left:0;right:0;top:100%;background:#0e1526;border-bottom:1px solid var(--line);box-shadow:0 20px 40px rgba(0,0,0,.5);
+  max-height:calc(100dvh - var(--hdr));overflow-y:auto;visibility:hidden;opacity:0;transform:translateY(-8px);transition:opacity .2s,transform .2s,visibility .2s}
+ nav.open{visibility:visible;opacity:1;transform:none}
+ nav ul{flex-direction:column;gap:0;padding:6px max(20px,env(safe-area-inset-left)) 8px}
+ nav a{font-size:17px;padding:14px 4px;border-radius:0;border-bottom:1px solid rgba(120,170,230,.12)}
+ nav a[aria-current=page]{border-left:3px solid var(--cyan);padding-left:12px}
+ .mcta{display:block;padding:12px max(20px,env(safe-area-inset-left)) 20px}
+ .mcta .btn{width:100%}
+}
+
+/* hero banner */
+.hero{position:relative;margin-top:24px;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:linear-gradient(135deg,#0e1526,#16213a 60%,#0e1526)}
+.hero>svg{position:absolute;inset:0;width:100%;height:100%;opacity:.8}
+.hero .in{position:relative;display:grid;grid-template-columns:1fr 1.05fr;gap:36px;align-items:center;padding:48px 40px}
+h1{font-size:clamp(30px,5.4vw,54px);line-height:1.08;margin:0 0 16px;color:#fff;letter-spacing:-.03em}
+h1 em{font-style:normal;background:linear-gradient(90deg,#ff7a1a,#ff9a45);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:18px;color:#b8c6ee;max-width:560px;margin:0 0 24px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0;padding:0;list-style:none}
+.chips li{font-size:13px;color:#c9d3f5;border:1px solid var(--line);background:rgba(15,23,41,.6);padding:4px 12px;border-radius:99px}
+.mosaic{display:grid;grid-template-columns:1.4fr 1fr;grid-template-rows:1fr 1fr 1fr;gap:10px;aspect-ratio:1.15/1}
+.tile{position:relative;overflow:hidden;border-radius:14px;border:1px solid var(--line);background:#16213a;box-shadow:0 0 36px rgba(255,122,26,.22)}
+.tile img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.tile:hover img{transform:scale(1.05)}
+.tile figcaption{position:absolute;left:8px;bottom:8px;font-size:12px;font-weight:600;color:#fff;background:rgba(11,18,32,.78);padding:3px 10px;border-radius:99px}
+.tile.main{grid-row:1/4}
+@media(max-width:860px){
+ .hero{margin-top:14px;border-radius:16px}
+ .hero .in{grid-template-columns:1fr;padding:28px 18px 22px;gap:24px}
+ .lead{font-size:16px}
+ .mosaic{aspect-ratio:auto;grid-template-columns:1fr 1fr;grid-template-rows:auto;height:auto}
+ .tile.main{grid-column:1/3;grid-row:auto;aspect-ratio:16/10}
+ .tile{aspect-ratio:4/3}
+ .tile.hide-s{display:none}
+}
+@media(max-width:560px){.cta .btn{width:100%}}
+
+/* image strip */
+.strip{margin:22px 0 0;overflow:hidden;border-radius:14px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.track{display:flex;gap:12px;width:max-content;animation:slide 46s linear infinite}
+.strip:hover .track,.strip:focus-within .track{animation-play-state:paused}
+.track img{width:200px;height:130px;object-fit:cover;border-radius:12px;border:1px solid var(--line);background:#16213a}
+@keyframes slide{to{transform:translateX(calc(-50% - 6px))}}
+@media(max-width:560px){.track img{width:150px;height:100px}}
+
+/* sections */
+h2{font-size:clamp(24px,4vw,34px);margin:64px 0 8px;color:#fff;letter-spacing:-.02em;line-height:1.2}
+h3{margin:0 0 6px;font-size:18px;color:#fff}
+.sub{color:#9fb0dd;margin:0 0 24px;max-width:680px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;transition:border-color .2s,box-shadow .2s,transform .2s}
+.card:hover{border-color:var(--cyan);box-shadow:0 0 22px rgba(30,107,255,.2);transform:translateY(-2px)}
+.card p{margin:0;color:var(--mute);font-size:15px}
+.card.img{padding:0;overflow:hidden}
+.card.img .th{width:100%;aspect-ratio:16/9;object-fit:cover;background:#16213a}
+.card.img .tx{padding:16px 18px 18px}
+.card .ph{aspect-ratio:16/9;display:grid;place-items:center;background:linear-gradient(135deg,#3a1d08,#0e1526);font-size:40px}
+@media(max-width:640px){h2{margin:44px 0 6px}.grid{grid-template-columns:1fr;gap:12px}}
+
+/* compare */
+.ba{display:grid;grid-template-columns:minmax(0,560px) 1fr;gap:32px;align-items:center}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.tabs button{border:1px solid var(--line);background:rgba(26,40,66,.6);color:#c9d3f5;border-radius:99px;padding:8px 16px;font:600 14px system-ui;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--grad);color:#0e1526;border-color:transparent}
+.cmp{position:relative;width:100%;aspect-ratio:1/1;border-radius:16px;overflow:hidden;border:1px solid var(--line);user-select:none;-webkit-user-select:none;background:#16213a}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.cmp .ovl{clip-path:inset(0 0 0 var(--p,50%))}
+.cmp .bar{position:absolute;top:0;bottom:0;left:var(--p,50%);width:3px;background:#fff;transform:translateX(-50%);box-shadow:0 0 8px rgba(0,0,0,.4);pointer-events:none}
+.cmp .knob{position:absolute;top:50%;left:var(--p,50%);width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:#fff;color:#7a3a0a;display:grid;place-items:center;font-weight:700;box-shadow:0 2px 10px rgba(0,0,0,.4);pointer-events:none}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
+.cmp:focus-within{outline:3px solid var(--cyan);outline-offset:3px}
+.lab{position:absolute;top:10px;padding:3px 10px;border-radius:99px;background:rgba(11,18,32,.78);color:#fff;font-size:12px;pointer-events:none}
+.l1{left:10px}.l2{right:10px}
+.cap{font-size:12px;color:var(--dim);margin:8px 2px 0}
+.points{list-style:none;margin:0;padding:0}
+.points li{margin:0 0 14px;padding-left:28px;position:relative;color:var(--mute)}
+.points li::before{content:"";position:absolute;left:0;top:.45em;width:12px;height:12px;border-radius:3px;border:2px solid var(--cyan);transform:rotate(45deg)}
+.points b{color:#fff}
+@media(max-width:860px){.ba{grid-template-columns:1fr;gap:20px}}
+
+/* steps */
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;list-style:none;padding:0;margin:0}
+.steps li{counter-increment:s;margin:0;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--grad);color:#fff;font-weight:700;margin-bottom:12px}
+.steps p{margin:0;color:var(--mute);font-size:15px}
+@media(max-width:760px){.steps{grid-template-columns:1fr}}
+
+/* industries, faq, band */
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin:0;padding:0;list-style:none}
+.tags a{display:block;padding:10px 18px;border:1px solid var(--line);border-radius:99px;background:rgba(15,23,41,.7);color:#c9d3f5;text-decoration:none;font-weight:600;font-size:15px;transition:.2s}
+.tags a:hover{border-color:var(--cyan);color:#fff}
+details{background:rgba(15,23,41,.7);border:1px solid var(--line);border-radius:12px;margin:10px 0}
+summary{font-weight:600;cursor:pointer;color:#fff;padding:16px 18px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--cyan);font-size:22px;line-height:1}
+details[open] summary::after{content:"\2212"}
+details p{margin:0;padding:0 18px 16px;color:var(--mute)}
+.band{background:linear-gradient(120deg,#1e6bff,#ff7a1a);color:#fff;border-radius:20px;padding:40px 28px;margin:64px 0 0;box-shadow:0 0 40px rgba(255,122,26,.3);display:flex;flex-wrap:wrap;gap:20px 32px;align-items:center;justify-content:space-between}
+.band h2{margin:0 0 6px}.band p{margin:0;max-width:560px}
+.band .btn{background:#fff;color:#7a3a0a;box-shadow:none}
+@media(max-width:640px){.band{padding:26px 18px;margin-top:44px}.band .btn{width:100%}}
+
+footer{border-top:1px solid var(--line);margin-top:64px;padding:32px 0 calc(32px + env(safe-area-inset-bottom));color:var(--dim);font-size:14px}
+.fcols{display:flex;flex-wrap:wrap;gap:28px 56px;justify-content:space-between}
+.fcols ul{list-style:none;margin:8px 0 0;padding:0}
+.fcols li{margin:6px 0}
+.fcols a{color:#9fb0dd;text-decoration:none}.fcols a:hover{color:#fff}
+.fcols strong{color:#fff}
+
+.pulse{animation:p 3s ease-in-out infinite}
+@keyframes p{0%,100%{opacity:.35}50%{opacity:1}}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ .pulse,.track{animation:none}
+ .strip{overflow-x:auto;-webkit-mask-image:none;mask-image:none}
+ *{transition:none!important}
+}
+
+</style>
+<style>
+.vids{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.vids figure{margin:0;background:#111a2e;border:1px solid #24324f;border-radius:14px;overflow:hidden}.vids video{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:#0e1526}.vids figcaption{padding:10px 14px;font-size:.9rem;color:#d5e1f2}@media(max-width:700px){.vids{grid-template-columns:1fr}}
+</style>
+<style>
+
+form{background:rgba(15,23,41,.8);border:1px solid var(--line);border-radius:16px;padding:22px;max-width:620px}
+label{display:block;font-weight:600;margin:14px 0 6px;font-size:14px;color:#c9d3f5}
+input,textarea,select{width:100%;padding:12px;border:1px solid rgba(120,170,230,.3);border-radius:10px;font:16px system-ui;background:#0e1526;color:#fff}
+textarea{min-height:120px}.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+form button{background:var(--grad);color:#0e1526;border:0;border-radius:12px;padding:13px 24px;font:600 16px system-ui;cursor:pointer}
+#msg{margin-top:12px;font-weight:600;color:#7aa8ff}
+.note{background:rgba(255,122,26,.15);border:1px solid rgba(167,139,250,.3);border-radius:12px;padding:14px 16px;margin-top:20px;font-size:14px;color:#c9d3f5}
+.hero.sub1 .in{grid-template-columns:1.1fr .9fr}.hero.sub1 .tile{aspect-ratio:4/3;border-radius:16px;overflow:hidden;position:relative}.hero.sub1 .tile img{width:100%;height:100%;object-fit:cover;display:block}
+@media(max-width:820px){.hero.sub1 .in{grid-template-columns:1fr;padding:32px 22px}}
+.card h3+p{margin-top:2px}main>.card+.card{margin-top:14px}
+
+</style>
+<style>
+.hero{background:linear-gradient(90deg,rgba(8,12,24,.93) 0,rgba(8,12,24,.8) 42%,rgba(8,12,24,.2) 100%),url(img/banner.jpg) center/cover no-repeat!important}.hero>svg{display:none}.hero .mosaic,.hero .tile{display:none}.hero .in,.hero.sub1 .in{grid-template-columns:1fr!important;min-height:400px;align-content:center}.hero .lead{max-width:520px}@media(max-width:820px){.hero{background:linear-gradient(180deg,rgba(8,12,24,.9) 0,rgba(8,12,24,.75) 55%,rgba(8,12,24,.45) 100%),url(img/banner.jpg) 70% center/cover no-repeat!important}.hero .in,.hero.sub1 .in{min-height:0;padding:32px 22px}}
+</style>
+<style>
+.btn,form button,.tabs button{transition:background .15s,color .15s,box-shadow .15s,transform .15s,border-color .15s}.tabs button:hover{border-color:#1e6bff;color:#fff}input:focus,textarea:focus,select:focus{outline:2px solid #1e6bff;outline-offset:1px;border-color:#1e6bff}a:hover{text-decoration-color:#ff7a1a}nav a:hover,nav a:focus-visible{color:#fff;background:rgba(30,107,255,.22)}.card:hover,.tags a:hover{border-color:#1e6bff}.btn:hover{transform:none!important;box-shadow:0 0 24px rgba(30,107,255,.3)}form button:hover{transform:none!important}.btn.alt,.btn.alt:hover{background:rgba(14,21,38,.85)!important;color:#fff!important;border:1px solid #1e6bff!important;box-shadow:none!important}nav a.btn:hover,nav a.btn:focus-visible{background:var(--grad);color:#0e1526}
+</style>
+<style>
+
+/* trust bar */
+.trustbar{margin:22px 0 0;padding:15px 20px;border:1px solid var(--line);border-radius:14px;background:rgba(15,23,41,.55)}
+.trustbar ul{display:flex;flex-wrap:wrap;gap:8px 22px;list-style:none;margin:0;padding:0;font-size:14.5px;color:#c9d3f5}
+.trustbar ul li{position:relative;padding-left:18px}
+.trustbar ul li::before{content:"";position:absolute;left:0;top:.55em;width:8px;height:8px;border-radius:2px;background:var(--cyan);transform:rotate(45deg)}
+.trustbar li.more a{font-weight:600;text-decoration:none;white-space:nowrap}
+.btn.sm{white-space:nowrap}
+@media(max-width:640px){.trustbar{padding:14px 16px}.trustbar ul{gap:8px 16px;font-size:14px}}
+/* preview note */
+.ribbon{background:rgba(255,122,26,.14);border:1px dashed rgba(255,154,69,.65);border-radius:12px;padding:12px 16px;margin:18px 0 0;font-size:14px;color:#ffd7b0}
+.ribbon b{color:#fff}
+/* sample set */
+.sample{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin:16px 0}
+.sample figure{margin:0}
+.sample figure img{width:100%;max-height:640px;object-fit:cover;border-radius:12px;border:1px solid var(--line);background:#16213a}
+.sample .cap{margin:8px 2px 0}
+.sample h3{font-size:20px;margin:0}
+.sample .meta{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px;padding:0;list-style:none}
+.sample .meta li{font-size:12.5px;color:#c9d3f5;border:1px solid var(--line);border-radius:99px;padding:3px 10px;background:rgba(15,23,41,.6)}
+.sample h4{margin:18px 0 8px;font-size:13px;text-transform:uppercase;letter-spacing:.07em;color:#9fb0dd;font-weight:700}
+table.cls{width:100%;border-collapse:collapse;font-size:14.5px}
+table.cls th,table.cls td{text-align:left;padding:7px 6px;border-bottom:1px solid var(--line);color:var(--mute)}
+table.cls th{color:#fff;font-weight:600}
+table.cls td.n{text-align:right;color:#fff;font-variant-numeric:tabular-nums}
+table.cls tr.tot td{border-bottom:0;color:#fff;font-weight:700}
+.guide{background:rgba(14,21,38,.85);border:1px solid var(--line);border-left:3px solid var(--cyan);border-radius:10px;padding:12px 14px;font-size:14px;color:#c9d3f5}
+.guide p{margin:0 0 8px}.guide p:last-child{margin:0}
+.sample .why{margin:12px 0 0;font-size:14.5px;color:var(--mute)}
+@media(max-width:900px){.sample{grid-template-columns:1fr;gap:18px}}
+/* generic helpers */
+.kv{list-style:none;margin:0;padding:0}
+.kv li{display:flex;gap:18px;justify-content:space-between;align-items:baseline;padding:11px 0;border-bottom:1px solid var(--line);color:var(--mute);font-size:15px}
+.kv li b{color:#fff;font-weight:600;text-align:right;white-space:nowrap}
+.kv li:last-child{border-bottom:0}
+ol.flow{counter-reset:f;list-style:none;margin:0;padding:0;display:grid;gap:16px}
+ol.flow li{counter-increment:f;position:relative;padding-left:54px;color:var(--mute);margin:0}
+ol.flow li::before{content:counter(f);position:absolute;left:0;top:-2px;width:34px;height:34px;display:grid;place-items:center;border-radius:50%;background:var(--grad);color:#fff;font-weight:700}
+ol.flow b{color:#fff}
+main>form{margin:22px auto 0}
+.hero{background:linear-gradient(90deg,rgba(8,12,24,.96) 0,rgba(8,12,24,.88) 48%,rgba(8,12,24,.5) 100%),url(img/banner.jpg) center/cover no-repeat!important}
+@media(max-width:820px){.hero{background:linear-gradient(180deg,rgba(8,12,24,.95) 0,rgba(8,12,24,.86) 58%,rgba(8,12,24,.62) 100%),url(img/banner.jpg) 70% center/cover no-repeat!important}}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px}
+.cols .card h3{font-size:17px}
+.card h3{font-size:17px}
+.card ul{margin:10px 0 0;padding-left:18px;color:var(--mute);font-size:15px}
+.card ul li{margin:6px 0}
+.card p+p{margin-top:10px}
+.card .small{font-size:13.5px;color:var(--dim);margin-top:10px}
+
+
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Organization",
+ "name": "LabelAnchor",
+ "url": "https://labelanchor.com/",
+ "logo": "https://labelanchor.com/img/logo-lockup.png",
+ "email": "contact@labelanchor.com",
+ "description": "Data labeling for AI teams: image, video, 3D, audio and text annotation, with two passes on every item."
+}
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WRVK3MVRFS"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-WRVK3MVRFS');
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header>
+ <div class="w top">
+  <a class="logo" href="./" aria-label="LabelAnchor home"><img src="img/logo-icon.svg" width="36" height="36" alt=""><span>label<b>anchor</b></span></a>
+  <nav id="nav" aria-label="Main">
+   <ul>
+    <li><a href="./">Home</a></li>
+    <li><a href="services">Services</a></li>
+    <li><a href="solutions">Solutions</a></li>
+    <li><a href="how-it-works">Process</a></li>
+    <li><a href="pricing">Pricing</a></li>
+    <li><a href="about">About</a></li>
+    <li><a href="faq">FAQ</a></li>
+    <li><a href="contact">Contact</a></li>
+   </ul>
+   <div class="mcta"><a class="btn" href="free-trial">Start the free trial</a></div>
+  </nav>
+  <a class="btn sm" href="free-trial">Free trial</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><span></span></button>
+ </div>
+</header>
+
+<main id="main" class="w">
+
+ <section class="hero" aria-labelledby="h1">
+  <div class="in">
+   <div>
+    <h1 id="h1">Send 50 items. Get labeled data back in two days, <em>free.</em></h1>
+    <p class="lead">Pick the 50 items you find hardest. We label them, write the guideline behind them, and send back a report on what we got wrong. No card, no obligation, and you keep everything.</p>
+    <div class="cta"><a class="btn" href="#form">Send my trial request</a><a class="btn alt" href="#comes-back">What comes back</a></div>
+    <ul class="chips" aria-label="Trial terms">
+     <li>Up to 50 items</li><li>1 to 2 business days</li><li>No card</li><li>NDA before your data moves</li>
+    </ul>
+   </div>
+  </div>
+ </section>
+
+ <h2>What to send</h2>
+ <p class="sub">Three things. The second one is optional.</p>
+ <ol class="steps">
+  <li><h3>The items</h3><p>Up to 50 files: images, short video clips, audio, point clouds or a text sample. Send the messy ones, the ones your own team argued about. A trial on easy data tells you nothing.</p></li>
+  <li><h3>Your guideline, if you have one</h3><p>A paragraph, a doc, or nothing at all. If you have nothing, we write the first version and you correct it. The correction is the useful part.</p></li>
+  <li><h3>The format you need</h3><p>COCO, YOLO, Pascal VOC, JSON or your own schema. If you are not sure, tell us which model you are training and we pick one that fits it.</p></li>
+ </ol>
+
+ <h2 id="form">Start the trial</h2>
+ <p class="sub">One form. We reply within one business day from contact@labelanchor.com.</p>
+
+<form id="f" novalidate>
+ <p style="margin:0 0 6px;font-size:14px;color:#9fb0dd">We reply within one business day. Need an NDA first? Say so and we send one.</p>
+ <label for="n">Your name</label>
+ <input id="n" name="name" required maxlength="100" autocomplete="name">
+ <label for="e">Work email</label>
+ <input id="e" name="email" type="email" required maxlength="150" autocomplete="email">
+ <label for="co">Company</label>
+ <input id="co" name="company" required maxlength="120" autocomplete="organization">
+ <label for="s">What needs labeling</label>
+ <select id="s" name="service" required>
+  <option value="">Choose one</option>
+  <option>Bounding boxes</option>
+  <option>Polygons and segmentation</option>
+  <option>Keypoints and pose</option>
+  <option>Video tracking</option>
+  <option>3D and point clouds</option>
+  <option>Audio transcription</option>
+  <option>Text and LLM feedback</option>
+  <option>Content moderation</option>
+  <option>Multilingual data</option>
+  <option>Not sure yet</option>
+ </select>
+ <label for="v">Roughly how many items</label>
+ <select id="v" name="volume" required>
+  <option value="">Choose one</option>
+  <option>Under 500</option>
+  <option>500 to 5,000</option>
+  <option>5,000 to 50,000</option>
+  <option>Over 50,000</option>
+  <option>Still estimating</option>
+ </select>
+ <label for="t">When you need it</label>
+ <select id="t" name="timeline" required>
+  <option value="">Choose one</option>
+  <option>This week</option>
+  <option>In 2 to 4 weeks</option>
+  <option>Next month or later</option>
+  <option>No date yet</option>
+ </select>
+ <label for="src">How you heard about us</label>
+ <select id="src" name="source" required>
+  <option value="">Choose one</option>
+  <option>Google search</option>
+  <option>LinkedIn or social</option>
+  <option>Referral</option>
+  <option>Email from us</option>
+  <option>Newsletter or blog</option>
+  <option>Directory or listing</option>
+  <option>Other</option>
+ </select>
+ <label for="m">What is the data, and what should be labeled?</label>
+ <textarea id="m" name="message" required maxlength="2000" placeholder="For example: 40 dashcam frames, boxes around pedestrians and vehicles, COCO output."></textarea>
+ <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+ <div style="margin-top:18px"><button type="submit">Send my trial request</button></div>
+ <p id="msg" role="status" aria-live="polite"></p>
+</form>
+<script>
+document.getElementById('f').addEventListener('submit',async function(ev){ev.preventDefault();var m=document.getElementById('msg'),b=this.querySelector('button');b.disabled=true;m.textContent='Sending...';try{var r=await fetch('contact',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(Object.fromEntries(new FormData(this)))});if(r.ok){m.textContent='Got it. We will reply within one business day from contact@labelanchor.com.';this.reset()}else{m.textContent='Could not send. Please try again, or email contact@labelanchor.com.';b.disabled=false}}catch(e){m.textContent='Could not send. Please try again, or email contact@labelanchor.com.';b.disabled=false}});
+</script>
+
+
+ <h2 id="comes-back">What comes back</h2>
+ <p class="sub">The same package a paying client gets, at trial size.</p>
+ <div class="grid">
+  <div class="card"><h3>Labeled items, in your format</h3><p>Every item labeled, then checked in a second pass against the written guideline. You get the export file itself, not screenshots of it.</p></div>
+  <div class="card"><h3>The guideline we wrote</h3><p>The class list, the rules, and what to do at edges, occlusion and anything ambiguous. Yours to keep and reuse, including with another vendor.</p></div>
+  <div class="card"><h3>A batch report</h3><p>Item counts, labels per class, the errors review found, the error rate we measured and the sample size behind it, and the cases we ruled on. <a href="quality">How the report is built</a>.</p></div>
+  <div class="card"><h3>A straight answer</h3><p>If your data is a bad fit for us, or the deadline is one we cannot hold, we say so in the same reply, with the reason.</p></div>
+ </div>
+
+ <h2>What it costs</h2>
+ <div class="cols">
+  <div class="card"><h3>Nothing</h3><p>No card, no deposit, no obligation to continue. The trial is free because we are a new team and you have no reason to take our word for quality yet.</p></div>
+  <div class="card"><h3>If it goes well</h3><p>We quote the next batch per project, in writing, before you commit to anything. The quote lists what it assumes, so scope arguments happen before the work, not after. <a href="pricing">How we price</a>.</p></div>
+  <div class="card"><h3>If it does not</h3><p>You keep the guideline, the report and the labeled data. No invoice, and no follow-up sequence.</p></div>
+ </div>
+
+ <h2>What we label</h2>
+ <p class="sub">The same list applies to paid batches. If your label type is not here, ask: the answer is usually yes.</p>
+ <ul class="tags">
+  <li><a href="services">Bounding boxes</a></li><li><a href="services">Polygons and segmentation</a></li><li><a href="services">Keypoints and pose</a></li><li><a href="services">Video tracking</a></li><li><a href="services">3D and point clouds</a></li><li><a href="services">Audio transcription</a></li><li><a href="services">Text and LLM feedback</a></li><li><a href="services">Content moderation</a></li><li><a href="services">Multilingual data</a></li>
+ </ul>
+ <p class="cap" style="margin-top:14px">Formats: COCO, YOLO, Pascal VOC, JSON, CSV, or a schema you send us. Tools: your own instance, or CVAT or Label Studio if you do not have one.</p>
+
+ <h2>How long it takes</h2>
+ <ul class="kv">
+  <li><span>Reply to your trial request</span><b>Within 1 business day</b></li>
+  <li><span>Trial delivered, after the NDA and files arrive</span><b>1 to 2 business days</b></li>
+  <li><span>Paid batches</span><b>Quoted per batch, date in the quote</b></li>
+ </ul>
+ <details><summary>What can slow a trial down</summary><p>Classes nobody can define in one sentence, a domain we have to learn from scratch, raw video files that need cutting first, and data that only opens in a tool you own. All four are solvable. We tell you which one applies before we start.</p></details>
+ <details><summary>What if I have more than 50 items?</summary><p>Send 50 of them. The trial is a sample, and the paid batch is quoted from what we learn on it. If the decision matters more than the batch size suggests, ask for a bigger pilot and we will consider it, but 50 is the offer on this page.</p></details>
+ <details><summary>Who reviews the trial?</summary><p>Both passes are done by the same person today. The batch is labeled, then re-read against your written guideline with the first pass hidden, so the second pass checks the rules rather than nodding at the same clicks. The disagreements and their rulings are in the report. When a second reviewer joins, they are named on your NDA. <a href="quality">How the two passes run</a>.</p></details>
+
+ <h2>Why the trial is free</h2>
+ <p class="sub" style="max-width:780px">LabelAnchor is new. There are no client logos on this page because there are no clients to show yet, and we are not going to invent them. What we can put in front of you today is work on your own data, checked twice, with the numbers behind it. That is the trial, and it is the only claim on this site you cannot check by reading.</p>
+
+ <section class="band">
+  <div><h2>Try us on 50 items of your own data</h2><p>Free, two days, and you keep the guideline and the report either way.</p></div>
+  <a class="btn" href="#form">Send my trial request</a>
+ </section>
+
+</main>
+
+<footer>
+ <div class="w fcols">
+  <div><strong>LabelAnchor</strong><br>Data labeling for AI teams.<br><a href="contact">Contact us</a><br><a href="mailto:contact@labelanchor.com">contact@labelanchor.com</a></div>
+  <div><strong>Services</strong><ul><li><a href="services">Annotation</a></li><li><a href="solutions">Solutions</a></li><li><a href="industries">Industries</a></li><li><a href="pricing">Pricing</a></li></ul></div>
+  <div><strong>Trust</strong><ul><li><a href="quality">Quality process</a></li><li><a href="security">Data security</a></li><li><a href="how-it-works">How it works</a></li><li><a href="faq">FAQ</a></li></ul></div>
+  <div><strong>Company</strong><ul><li><a href="about">About</a></li><li><a href="careers">Careers</a></li><li><a href="blog/">Blog</a></li><li><a href="free-trial">Free trial</a></li></ul></div>
+  <div>&copy; 2026 LabelAnchor</div>
+ </div>
+ <p style="margin:14px 0 0;font-size:13px;color:#9fb0dd">Find us on: <a href="https://twelve.tools" style="color:#9fb0dd;text-decoration:none">Twelve Tools</a>, <a href="https://fazier.com" style="color:#9fb0dd;text-decoration:none">Fazier</a>, <a href="https://dang.ai" style="color:#9fb0dd;text-decoration:none">Dang.ai</a></p>
+</footer>
+
+<script>
+(function(){
+ /* menu */
+ var b=document.querySelector('.burger'),n=document.getElementById('nav'),mq=window.matchMedia('(max-width:1020px)');
+ function set(o){n.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu')}
+ b.addEventListener('click',function(){set(!n.classList.contains('open'))});
+ n.addEventListener('click',function(e){if(e.target.closest('a'))set(false)});
+ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&n.classList.contains('open')){set(false);b.focus()}});
+ document.addEventListener('click',function(e){if(n.classList.contains('open')&&!e.target.closest('header'))set(false)});
+ if(mq.addEventListener){mq.addEventListener('change',function(){set(false)})}else{mq.addListener(function(){set(false)})}
+})();
+</script>
+</body>
+</html>

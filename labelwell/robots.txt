@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://labelanchor.com/sitemap.xml

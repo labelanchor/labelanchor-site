@@ -1,0 +1,16 @@
+{
+  "name": "labelanchor-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "labelanchor.com website: static pages in ./labelwell plus the contact form endpoint",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
