@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Free trial: 50 items labeled in two days, free | LabelAnchor</title><link rel="canonical" href="https://labelanchor.com/free-trial">
-<meta name="description" content="Send up to 50 items of your own data. We label them, write the guideline, and return a report on what we got wrong, free, in 1 to 2 business days.">
+<title>Free Data Labeling Trial: 50 Items | LabelAnchor</title><link rel="canonical" href="https://labelanchor.com/free-trial">
+<meta name="description" content="Send 50 items of your own data. Get back labels in your format, the written guideline and a report with the error rate, free, in 1-2 business days.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="LabelAnchor">
 <meta property="og:url" content="https://labelanchor.com/free-trial">
-<meta property="og:title" content="Free trial: 50 items labeled in two days, free | LabelAnchor">
-<meta property="og:description" content="Send up to 50 items of your own data. We label them, write the guideline, and return a report on what we got wrong, free, in 1 to 2 business days.">
+<meta property="og:title" content="Free Data Labeling Trial: 50 Items | LabelAnchor">
+<meta property="og:description" content="Send 50 items of your own data. Get back labels in your format, the written guideline and a report with the error rate, free, in 1-2 business days.">
 <meta property="og:image" content="https://labelanchor.com/img/banner.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Free trial: 50 items labeled in two days, free | LabelAnchor">
-<meta name="twitter:description" content="Send up to 50 items of your own data. We label them, write the guideline, and return a report on what we got wrong, free, in 1 to 2 business days.">
+<meta name="twitter:title" content="Free Data Labeling Trial: 50 Items | LabelAnchor">
+<meta name="twitter:description" content="Send 50 items of your own data. Get back labels in your format, the written guideline and a report with the error rate, free, in 1-2 business days.">
 <meta name="twitter:image" content="https://labelanchor.com/img/banner.jpg">
 <link rel="icon" type="image/svg+xml" href="img/logo-icon.svg"><link rel="apple-touch-icon" href="img/logo-icon.png">
 <meta name="theme-color" content="#0e1526">
@@ -238,6 +238,7 @@ table.cls tr.tot td{border-bottom:0;color:#fff;font-weight:700}
 .kv li{display:flex;gap:18px;justify-content:space-between;align-items:baseline;padding:11px 0;border-bottom:1px solid var(--line);color:var(--mute);font-size:15px}
 .kv li b{color:#fff;font-weight:600;text-align:right;white-space:nowrap}
 .kv li:last-child{border-bottom:0}
+@media(max-width:640px){.kv li b{white-space:normal}}
 ol.flow{counter-reset:f;list-style:none;margin:0;padding:0;display:grid;gap:16px}
 ol.flow li{counter-increment:f;position:relative;padding-left:54px;color:var(--mute);margin:0}
 ol.flow li::before{content:counter(f);position:absolute;left:0;top:-2px;width:34px;height:34px;display:grid;place-items:center;border-radius:50%;background:var(--grad);color:#fff;font-weight:700}
@@ -304,11 +305,11 @@ main>form{margin:22px auto 0}
  <section class="hero" aria-labelledby="h1">
   <div class="in">
    <div>
-    <h1 id="h1">Send 50 items. Get labeled data back in two days, <em>free.</em></h1>
+    <h1 id="h1">Send 50 items. Get labeled data back in 1-2 business days, <em>free.</em></h1>
     <p class="lead">Pick the 50 items you find hardest. We label them, write the guideline behind them, and send back a report on what we got wrong. No card, no obligation, and you keep everything.</p>
     <div class="cta"><a class="btn" href="#form">Send my trial request</a><a class="btn alt" href="#comes-back">What comes back</a></div>
     <ul class="chips" aria-label="Trial terms">
-     <li>Up to 50 items</li><li>1 to 2 business days</li><li>No card</li><li>NDA before your data moves</li>
+     <li>Up to 50 items</li><li>1-2 business days</li><li>No card</li><li>NDA before your data moves</li>
     </ul>
    </div>
   </div>
@@ -344,7 +345,7 @@ main>form{margin:22px auto 0}
   <option>Audio transcription</option>
   <option>Text and LLM feedback</option>
   <option>Content moderation</option>
-  <option>Multilingual data</option>
+  <option>Arabic and English data</option>
   <option>Not sure yet</option>
  </select>
  <label for="v">Roughly how many items</label>
@@ -397,7 +398,7 @@ document.getElementById('f').addEventListener('submit',async function(ev){ev.pre
 
  <h2>What it costs</h2>
  <div class="cols">
-  <div class="card"><h3>Nothing</h3><p>No card, no deposit, no obligation to continue. The trial is free because we are a new team and you have no reason to take our word for quality yet.</p></div>
+  <div class="card"><h3>Nothing</h3><p>No card, no deposit, no obligation to continue. The trial is free because we are new and you have no reason to take our word for quality yet.</p></div>
   <div class="card"><h3>If it goes well</h3><p>We quote the next batch per project, in writing, before you commit to anything. The quote lists what it assumes, so scope arguments happen before the work, not after. <a href="pricing">How we price</a>.</p></div>
   <div class="card"><h3>If it does not</h3><p>You keep the guideline, the report and the labeled data. No invoice, and no follow-up sequence.</p></div>
  </div>
@@ -405,25 +406,25 @@ document.getElementById('f').addEventListener('submit',async function(ev){ev.pre
  <h2>What we label</h2>
  <p class="sub">The same list applies to paid batches. If your label type is not here, ask: the answer is usually yes.</p>
  <ul class="tags">
-  <li><a href="services">Bounding boxes</a></li><li><a href="services">Polygons and segmentation</a></li><li><a href="services">Keypoints and pose</a></li><li><a href="services">Video tracking</a></li><li><a href="services">3D and point clouds</a></li><li><a href="services">Audio transcription</a></li><li><a href="services">Text and LLM feedback</a></li><li><a href="services">Content moderation</a></li><li><a href="services">Multilingual data</a></li>
+  <li><a href="services#bounding-box">Bounding boxes</a></li><li><a href="services#polygon">Polygons and segmentation</a></li><li><a href="services#keypoint">Keypoints and pose</a></li><li><a href="services#video">Video tracking</a></li><li><a href="services#point-cloud">3D and point clouds</a></li><li><a href="services#transcription">Audio transcription</a></li><li><a href="services#llm-feedback">Text and LLM feedback</a></li><li><a href="services#content-moderation">Content moderation</a></li><li><a href="services#languages">Arabic and English data</a></li>
  </ul>
  <p class="cap" style="margin-top:14px">Formats: COCO, YOLO, Pascal VOC, JSON, CSV, or a schema you send us. Tools: your own instance, or CVAT or Label Studio if you do not have one.</p>
 
  <h2>How long it takes</h2>
  <ul class="kv">
   <li><span>Reply to your trial request</span><b>Within 1 business day</b></li>
-  <li><span>Trial delivered, after the NDA and files arrive</span><b>1 to 2 business days</b></li>
+  <li><span>Trial delivered, after the NDA and files arrive</span><b>1-2 business days</b></li>
   <li><span>Paid batches</span><b>Quoted per batch, date in the quote</b></li>
  </ul>
  <details><summary>What can slow a trial down</summary><p>Classes nobody can define in one sentence, a domain we have to learn from scratch, raw video files that need cutting first, and data that only opens in a tool you own. All four are solvable. We tell you which one applies before we start.</p></details>
  <details><summary>What if I have more than 50 items?</summary><p>Send 50 of them. The trial is a sample, and the paid batch is quoted from what we learn on it. If the decision matters more than the batch size suggests, ask for a bigger pilot and we will consider it, but 50 is the offer on this page.</p></details>
- <details><summary>Who reviews the trial?</summary><p>Both passes are done by the same person today. The batch is labeled, then re-read against your written guideline with the first pass hidden, so the second pass checks the rules rather than nodding at the same clicks. The disagreements and their rulings are in the report. When a second reviewer joins, they are named on your NDA. <a href="quality">How the two passes run</a>.</p></details>
+ <details><summary>Who reviews the trial?</summary><p>The same person does both passes. The batch is labeled, then re-read against your written guideline with the first pass hidden, so the second pass checks the rules rather than nodding at the same clicks. The disagreements and their rulings are in the report. <a href="quality">How the two passes run</a>.</p></details>
 
  <h2>Why the trial is free</h2>
  <p class="sub" style="max-width:780px">LabelAnchor is new. There are no client logos on this page because there are no clients to show yet, and we are not going to invent them. What we can put in front of you today is work on your own data, checked twice, with the numbers behind it. That is the trial, and it is the only claim on this site you cannot check by reading.</p>
 
  <section class="band">
-  <div><h2>Try us on 50 items of your own data</h2><p>Free, two days, and you keep the guideline and the report either way.</p></div>
+  <div><h2>Try us on 50 items of your own data</h2><p>Free, 1-2 business days, and you keep the guideline and the report either way.</p></div>
   <a class="btn" href="#form">Send my trial request</a>
  </section>
 

@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Data security, NDA and DPA | LabelAnchor</title><link rel="canonical" href="https://labelanchor.com/security">
-<meta name="description" content="How your data is handled at LabelAnchor: NDA before files move, DPA on request, every person with access named on the NDA, deletion within 30 days with written confirmation, and no reuse ever.">
+<title>Data Labeling Security: NDA, DPA, Deletion | LabelAnchor</title><link rel="canonical" href="https://labelanchor.com/security">
+<meta name="description" content="How we handle your data: NDA before files move, DPA on request, access named on the NDA, no reuse, and deletion within 30 days of final delivery.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="LabelAnchor">
 <meta property="og:url" content="https://labelanchor.com/security">
-<meta property="og:title" content="Data security, NDA and DPA | LabelAnchor">
-<meta property="og:description" content="How your data is handled at LabelAnchor: NDA before files move, DPA on request, every person with access named on the NDA, deletion within 30 days with written confirmation, and no reuse ever.">
+<meta property="og:title" content="Data Labeling Security: NDA, DPA, Deletion | LabelAnchor">
+<meta property="og:description" content="How we handle your data: NDA before files move, DPA on request, access named on the NDA, no reuse, and deletion within 30 days of final delivery.">
 <meta property="og:image" content="https://labelanchor.com/img/banner.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Data security, NDA and DPA | LabelAnchor">
-<meta name="twitter:description" content="How your data is handled at LabelAnchor: NDA before files move, DPA on request, every person with access named on the NDA, deletion within 30 days with written confirmation, and no reuse ever.">
+<meta name="twitter:title" content="Data Labeling Security: NDA, DPA, Deletion | LabelAnchor">
+<meta name="twitter:description" content="How we handle your data: NDA before files move, DPA on request, access named on the NDA, no reuse, and deletion within 30 days of final delivery.">
 <meta name="twitter:image" content="https://labelanchor.com/img/banner.jpg">
 <link rel="icon" type="image/svg+xml" href="img/logo-icon.svg"><link rel="apple-touch-icon" href="img/logo-icon.png">
 <meta name="theme-color" content="#0e1526">
@@ -238,6 +238,7 @@ table.cls tr.tot td{border-bottom:0;color:#fff;font-weight:700}
 .kv li{display:flex;gap:18px;justify-content:space-between;align-items:baseline;padding:11px 0;border-bottom:1px solid var(--line);color:var(--mute);font-size:15px}
 .kv li b{color:#fff;font-weight:600;text-align:right;white-space:nowrap}
 .kv li:last-child{border-bottom:0}
+@media(max-width:640px){.kv li b{white-space:normal}}
 ol.flow{counter-reset:f;list-style:none;margin:0;padding:0;display:grid;gap:16px}
 ol.flow li{counter-increment:f;position:relative;padding-left:54px;color:var(--mute);margin:0}
 ol.flow li::before{content:counter(f);position:absolute;left:0;top:-2px;width:34px;height:34px;display:grid;place-items:center;border-radius:50%;background:var(--grad);color:#fff;font-weight:700}
@@ -311,6 +312,9 @@ main>form{margin:22px auto 0}
   </div>
  </section>
 
+ <h2>How we handle your data</h2>
+ <p class="sub" style="max-width:780px">LabelAnchor signs an NDA before any file moves and a data processing agreement on request. Only people named on the NDA can open your files. Your data is used for your project alone, never for training or for another client, and it is deleted within 30 days of final delivery, with written confirmation. See also <a href="quality">how we check labels</a>.</p>
+
  <h2>Before anything moves</h2>
  <div class="cols">
   <div class="card"><h3>NDA</h3><p>Mutual, signed before the first file. Ours or yours, whichever your legal team prefers. It covers the data, the guideline and anything we learn about your model.</p></div>
@@ -323,7 +327,7 @@ main>form{margin:22px auto 0}
 
  <h2>Who touches it</h2>
  <div class="cols">
-  <div class="card"><h3>Named on the NDA</h3><p>Access is limited to the person who works your batch, and that person is named on the NDA. When a second reviewer is added, they are named on the NDA before they see a file. Nobody else on our side gets the files, including for demos, training or a portfolio.</p></div>
+  <div class="card"><h3>Named on the NDA</h3><p>Access is limited to the person who works your batch, and that person is named on the NDA. Nobody else gets the files, including for demos, training or a portfolio.</p></div>
   <div class="card"><h3>One shared project per client</h3><p>Each client gets its own project and folder. There is no shared workspace where two clients' data can meet.</p></div>
   <div class="card"><h3>Two-step verification</h3><p>Turned on for the account that receives your files. Access to a client folder is removed when the batch closes.</p></div>
  </div>
