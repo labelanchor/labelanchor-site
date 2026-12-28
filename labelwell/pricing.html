@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>How we price data labeling | LabelAnchor</title><link rel="canonical" href="https://labelanchor.com/pricing">
-<meta name="description" content="No per-label price list. How LabelAnchor prices a labeling batch: what drives the cost, how you get a fixed quote after a free trial, and what the quote includes.">
+<title>Data Labeling Pricing: What Sets the Cost | LabelAnchor</title><link rel="canonical" href="https://labelanchor.com/pricing">
+<meta name="description" content="What drives data labeling cost: label type, density, ambiguity, volume and deadline. You get a fixed quote per batch after a free trial on your data.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="LabelAnchor">
 <meta property="og:url" content="https://labelanchor.com/pricing">
-<meta property="og:title" content="How we price data labeling | LabelAnchor">
-<meta property="og:description" content="No per-label price list. How LabelAnchor prices a labeling batch: what drives the cost, how you get a fixed quote after a free trial, and what the quote includes.">
+<meta property="og:title" content="Data Labeling Pricing: What Sets the Cost | LabelAnchor">
+<meta property="og:description" content="What drives data labeling cost: label type, density, ambiguity, volume and deadline. You get a fixed quote per batch after a free trial on your data.">
 <meta property="og:image" content="https://labelanchor.com/img/banner.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="How we price data labeling | LabelAnchor">
-<meta name="twitter:description" content="No per-label price list. How LabelAnchor prices a labeling batch: what drives the cost, how you get a fixed quote after a free trial, and what the quote includes.">
+<meta name="twitter:title" content="Data Labeling Pricing: What Sets the Cost | LabelAnchor">
+<meta name="twitter:description" content="What drives data labeling cost: label type, density, ambiguity, volume and deadline. You get a fixed quote per batch after a free trial on your data.">
 <meta name="twitter:image" content="https://labelanchor.com/img/banner.jpg">
 <link rel="icon" type="image/svg+xml" href="img/logo-icon.svg"><link rel="apple-touch-icon" href="img/logo-icon.png">
 <meta name="theme-color" content="#0e1526">
@@ -238,6 +238,7 @@ table.cls tr.tot td{border-bottom:0;color:#fff;font-weight:700}
 .kv li{display:flex;gap:18px;justify-content:space-between;align-items:baseline;padding:11px 0;border-bottom:1px solid var(--line);color:var(--mute);font-size:15px}
 .kv li b{color:#fff;font-weight:600;text-align:right;white-space:nowrap}
 .kv li:last-child{border-bottom:0}
+@media(max-width:640px){.kv li b{white-space:normal}}
 ol.flow{counter-reset:f;list-style:none;margin:0;padding:0;display:grid;gap:16px}
 ol.flow li{counter-increment:f;position:relative;padding-left:54px;color:var(--mute);margin:0}
 ol.flow li::before{content:counter(f);position:absolute;left:0;top:-2px;width:34px;height:34px;display:grid;place-items:center;border-radius:50%;background:var(--grad);color:#fff;font-weight:700}
@@ -304,24 +305,27 @@ main>form{margin:22px auto 0}
  <section class="hero sub1" aria-labelledby="h1">
   <div class="in">
    <div>
-    <h1 id="h1">How we price, without a <em>price list.</em></h1>
+    <h1 id="h1">How we price data labeling, without a <em>price list.</em></h1>
     <p class="lead">There is no per-label rate on this page, and that is deliberate. Two jobs that look identical can differ five times in effort, and a number published before we see your data is a guess wearing a suit.</p>
     <ul class="chips" aria-label="Pricing terms"><li>Trial first</li><li>Fixed quote per batch</li><li>Assumptions in writing</li><li>No hourly surprises</li></ul>
    </div>
   </div>
  </section>
 
+ <h2>How pricing works</h2>
+ <p class="sub" style="max-width:780px">LabelAnchor prices data labeling with a fixed quote per batch, given in writing after a free trial of 50 items on your own data. The quote depends on label type, labels per item, ambiguity, volume, deadline and review depth. It lists its assumptions, and it includes the guideline, two passes on every item, the batch report and one rework round.</p>
+
  <h2>Why there is no list price</h2>
  <p class="sub" style="max-width:780px">A per-label rate assumes every label costs the same. They do not. A box around a car in daylight and a box around the same car half behind a tree take different amounts of judgement, and judgement is what you are buying. A published rate would either overcharge the easy work or lose money on the hard work, and in both cases we would end up arguing about scope after delivery instead of before it. So the number comes from your data, once, in writing.</p>
 
  <h2>What sets your price</h2>
  <ul class="kv">
-  <li><span>Label type</span><b>Boxes are the cheapest. Polygons, masks, tracking and 3D take longer per item</b></li>
+  <li><span><a href="services">Label type</a></span><b>Boxes are the cheapest. Polygons, masks, tracking and 3D take longer per item</b></li>
   <li><span>Label density</span><b>Labels per item matters more than items. A 40-object street scene is not a 2-object product photo</b></li>
   <li><span>Ambiguity</span><b>How much of the work is judgement calls. Ambiguity is the single biggest driver</b></li>
   <li><span>Volume</span><b>Larger batches cost less per item, because the guideline is written once</b></li>
-  <li><span>Turnaround</span><b>A short deadline means more people on it at once</b></li>
-  <li><span>Review depth</span><b>Two passes are standard. A third pass or expert review is quoted separately</b></li>
+  <li><span>Turnaround</span><b>A short deadline costs more than a relaxed one</b></li>
+  <li><span>Review depth</span><b>Two passes are standard. A third pass is quoted separately</b></li>
   <li><span>Tool and format work</span><b>Converting to a schema nobody has written a converter for is real work</b></li>
   <li><span>Rework terms</span><b>How long the dispute window runs and how much rework you want in the price</b></li>
  </ul>
@@ -337,11 +341,11 @@ main>form{margin:22px auto 0}
  <h2>What the quote includes</h2>
  <ul class="points">
   <li><b>Guideline writing</b>, and the revisions that come out of the first batch.</li>
-  <li><b>Two-pass review</b> on every item, with the adjudication log.</li>
+  <li><b><a href="quality">Two-pass review</a></b> on every item, with the adjudication log.</li>
   <li><b>The batch report</b> with the sample size and the measured error rate.</li>
   <li><b>Format conversion</b> to the schema we agreed.</li>
   <li><b>One rework round</b> inside the dispute window.</li>
-  <li><b>A named contact</b> who answers questions about your batch, not a ticket queue.</li>
+  <li><b>One contact</b> who answers questions about your batch, not a ticket queue.</li>
  </ul>
 
  <h2>What it does not include</h2>

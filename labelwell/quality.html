@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Quality process: two-pass review, sampling, error rates | LabelAnchor</title><link rel="canonical" href="https://labelanchor.com/quality">
-<meta name="description" content="How LabelAnchor checks data labeling: guideline first, two passes on every item, an adjudication log, a 10 percent acceptance sample, and an error rate reported per batch with its sample size.">
+<title>Data Labeling Quality: Two Passes, 10% Sample | LabelAnchor</title><link rel="canonical" href="https://labelanchor.com/quality">
+<meta name="description" content="How we check labels: a written guideline, two passes on every item, a 10% sample with the error rate reported, and a 14-day dispute window.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="LabelAnchor">
 <meta property="og:url" content="https://labelanchor.com/quality">
-<meta property="og:title" content="Quality process: two-pass review, sampling, error rates | LabelAnchor">
-<meta property="og:description" content="How LabelAnchor checks data labeling: guideline first, two passes on every item, an adjudication log, a 10 percent acceptance sample, and an error rate reported per batch with its sample size.">
+<meta property="og:title" content="Data Labeling Quality: Two Passes, 10% Sample | LabelAnchor">
+<meta property="og:description" content="How we check labels: a written guideline, two passes on every item, a 10% sample with the error rate reported, and a 14-day dispute window.">
 <meta property="og:image" content="https://labelanchor.com/img/banner.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Quality process: two-pass review, sampling, error rates | LabelAnchor">
-<meta name="twitter:description" content="How LabelAnchor checks data labeling: guideline first, two passes on every item, an adjudication log, a 10 percent acceptance sample, and an error rate reported per batch with its sample size.">
+<meta name="twitter:title" content="Data Labeling Quality: Two Passes, 10% Sample | LabelAnchor">
+<meta name="twitter:description" content="How we check labels: a written guideline, two passes on every item, a 10% sample with the error rate reported, and a 14-day dispute window.">
 <meta name="twitter:image" content="https://labelanchor.com/img/banner.jpg">
 <link rel="icon" type="image/svg+xml" href="img/logo-icon.svg"><link rel="apple-touch-icon" href="img/logo-icon.png">
 <meta name="theme-color" content="#0e1526">
@@ -238,6 +238,7 @@ table.cls tr.tot td{border-bottom:0;color:#fff;font-weight:700}
 .kv li{display:flex;gap:18px;justify-content:space-between;align-items:baseline;padding:11px 0;border-bottom:1px solid var(--line);color:var(--mute);font-size:15px}
 .kv li b{color:#fff;font-weight:600;text-align:right;white-space:nowrap}
 .kv li:last-child{border-bottom:0}
+@media(max-width:640px){.kv li b{white-space:normal}}
 ol.flow{counter-reset:f;list-style:none;margin:0;padding:0;display:grid;gap:16px}
 ol.flow li{counter-increment:f;position:relative;padding-left:54px;color:var(--mute);margin:0}
 ol.flow li::before{content:counter(f);position:absolute;left:0;top:-2px;width:34px;height:34px;display:grid;place-items:center;border-radius:50%;background:var(--grad);color:#fff;font-weight:700}
@@ -304,29 +305,32 @@ main>form{margin:22px auto 0}
  <section class="hero sub1" aria-labelledby="h1">
   <div class="in">
    <div>
-    <h1 id="h1">Quality is a process you can audit, not a <em>percentage on a homepage.</em></h1>
+    <h1 id="h1">Data labeling quality you can audit, not a <em>percentage on a homepage.</em></h1>
     <p class="lead">Six things happen on every batch we deliver. All six are written down, and five of them leave a document you get with the data.</p>
     <ul class="chips" aria-label="Quality terms"><li>Two passes on every item</li><li>Adjudication log</li><li>10 percent acceptance sample</li><li>14 day dispute window</li></ul>
    </div>
   </div>
  </section>
 
+ <h2>How we check labels</h2>
+ <p class="sub" style="max-width:780px">LabelAnchor gives every item two passes, the second blind from the guideline. Every disagreement goes in a log. We then check a 10 percent sample and report the error rate next to the sample size. You have a 14-day dispute window, and agreed errors are fixed in 1 business day. For the ideas behind this, read <a href="blog/data-annotation-quality">how to measure data annotation quality</a>.</p>
+
  <h2>The six steps</h2>
  <ol class="flow">
   <li><b>Guideline before labeling.</b> We write the class list and the rules with you and close the list before item one. A case that appears mid-batch goes into the guideline before the next item is labeled, and the version number moves.</li>
   <li><b>Pass one: labeling.</b> The annotator labels every item against that guideline, in your tool or ours. Nothing is labeled from memory or from a similar batch.</li>
-  <li><b>Pass two: a fresh read of the guideline.</b> The batch is worked again against the written guideline only, with the first pass hidden, so the second pass checks the rules rather than confirming the first pass's clicks. Where the two readings differ, the item goes to adjudication. It does not go to whoever is faster.</li>
+  <li><b>Pass two: a fresh read of the guideline.</b> The batch is worked again against the written guideline only, with the first pass hidden, so the second pass checks the rules rather than confirming the first pass's clicks. Where the two readings differ, the item goes to adjudication.</li>
   <li><b>Adjudication log.</b> Every disagreement is recorded: item ID, the two readings, the ruling, and the guideline clause the ruling comes from. You get the log with the batch, including the disagreements we settled ourselves.</li>
-  <li><b>Acceptance sampling.</b> We pull a random 10 percent of the delivered batch, at least 25 items and no more than 200, and check those end to end against the guideline. The error rate is the share of sampled items with at least one error. It is always reported next to the sample size, because a rate without a sample size tells you nothing.</li>
+  <li><b>Acceptance sampling.</b> We pull a random 10 percent of the delivered batch, at least 25 items, and check those end to end against the guideline. The error rate is the share of sampled items with at least one error. It is always reported next to the sample size, because a rate without a sample size tells you nothing.</li>
   <li><b>Batch report and rework.</b> The report ships with the data. Anything you disagree with inside the dispute window is redone free.</li>
  </ol>
 
- <div class="note"><b>Who does the two passes.</b> LabelAnchor is a new one-person team, so today the same person does both passes: the batch is labeled, then the guideline is reopened and the batch re-read with the first pass hidden, so the second pass is a check against the written rules rather than a confirmation of the same clicks. When a second reviewer joins, they are named on your NDA and this page is updated.</div>
+ <div class="note"><b>Who does the two passes.</b> The same person does both passes: the batch is labeled, then the guideline is reopened and the batch re-read with the first pass hidden, so the second pass is a check against the written rules rather than a confirmation of the same clicks.</div>
 
  <h2>At a glance</h2>
  <ul class="kv">
   <li><span>Passes per item</span><b>2</b></li>
-  <li><span>Acceptance sample per batch</span><b>10 percent, min 25, max 200 items</b></li>
+  <li><span>Acceptance sample per batch</span><b>10 percent, min 25 items</b></li>
   <li><span>Error rate reported</span><b>Per batch, with the sample size</b></li>
   <li><span>Rework trigger</span><b>Any item agreed wrong, or a measured rate above the threshold in the quote</b></li>
   <li><span>Dispute window</span><b>14 days after delivery</b></li>
@@ -359,7 +363,7 @@ main>form{margin:22px auto 0}
  </ul>
 
  <section class="band">
-  <div><h2>See the process on your own data</h2><p>50 items, two days, free. The batch report comes with it.</p></div>
+  <div><h2>See the process on your own data</h2><p>50 items, 1-2 business days, free. The batch report comes with it.</p></div>
   <a class="btn" href="free-trial">Start the free trial</a>
  </section>
 
